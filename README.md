@@ -1,7 +1,10 @@
 # Swaw Harness · Harness a million tools（御百万工具）
 
 能否让 AI 解决问题时，沉淀工具？
+
 若有百万工具，如何驾驭？
+
+可否沿用 Unix 哲学：一切接文件？
 
 ## 一、聚集、组装、御用（Gather · Weave · Wield）
 
